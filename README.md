@@ -95,7 +95,7 @@ These are projects I learned from or used as references, not my original ones:
 - [OneShot](https://github.com/mahadihasan9/OneShot)
 - [termux-android-hello](https://github.com/mahadihasan9/termux-android-hello)
 - [Zygisk-Il2CppDumper](https://github.com/mahadihasan9/Zygisk-Il2CppDumper)
-- [https://github.com/mahadihasan9/KittyMemoryEx.git]
+- https://github.com/mahadihasan9/KittyMemoryEx.git
 
 ---
 
