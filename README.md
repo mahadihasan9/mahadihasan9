@@ -96,7 +96,6 @@ These are projects I learned from or used as references, not my original ones:
 - [termux-android-hello](https://github.com/mahadihasan9/termux-android-hello)
 - [Zygisk-Il2CppDumper](https://github.com/mahadihasan9/Zygisk-Il2CppDumper)
 - [KittyMemoryEx](https://github.com/mahadihasan9/KittyMemoryEx.git)
-- 
 
 ---
 
