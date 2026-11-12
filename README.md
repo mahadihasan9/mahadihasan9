@@ -1,3 +1,5 @@
+<div align="center">
+
 ```
  ███╗   ███╗ █████╗ ██╗  ██╗ █████╗ ██████╗ ██╗
  ████╗ ████║██╔══██╗██║  ██║██╔══██╗██╔══██╗██║
@@ -7,50 +9,77 @@
  ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═════╝ ╚═╝
 ```
 
-# Hi, I'm Mahdi Bin Iqbal 👋
+# Mahdi Bin Iqbal
 
-**Junior Developer | Python Enthusiast | Cybersecurity Learner**
+**Backend Developer · Python & Android Developer · Cybersecurity Enthusiast**
 
-> I build small projects, learn practical technologies, and improve my skills through hands-on work.
+Building secure, practical software and learning by shipping real projects.
 
-<p align="center">
-  <a href="https://mahdi-bin-iqbal.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Website-3498db?style=flat-square&logo=firefox-browser" alt="Portfolio" />
-  </a>
-  <a href="mailto:islammdmahadi942@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Gmail-e74c3c?style=flat-square&logo=gmail" alt="Email" />
-  </a>
-  <a href="https://github.com/mahadihasan9">
-    <img src="https://img.shields.io/badge/GitHub-mahadihasan9-333333?style=flat-square&logo=github" alt="GitHub" />
-  </a>
-  <a href="https://t.me/mahadihasan099">
-    <img src="https://img.shields.io/badge/Telegram-%40mahadihasan099-0088CC?style=flat-square&logo=telegram" alt="Telegram" />
-  </a>
-</p>
+<a href="https://mahdi-bin-iqbal.netlify.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Website-3498db?style=flat-square&logo=firefox-browser" alt="Portfolio" />
+</a>
+<a href="mailto:islammdmahadi942@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Gmail-e74c3c?style=flat-square&logo=gmail" alt="Email" />
+</a>
+<a href="https://github.com/mahadihasan9">
+  <img src="https://img.shields.io/badge/GitHub-mahadihasan9-333333?style=flat-square&logo=github" alt="GitHub" />
+</a>
+<a href="https://t.me/mahadihasan099">
+  <img src="https://img.shields.io/badge/Telegram-%40mahadihasan099-0088CC?style=flat-square&logo=telegram" alt="Telegram" />
+</a>
+
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-I am a junior developer focused on **Python, backend development, automation, and cybersecurity concepts**. I enjoy building practical projects and learning through real-world work. I like exploring technologies like Linux, Docker, Android development, FastAPI, Flask, and Arduino-based systems.
+I am a software developer focused on **Python, backend development, Android development, automation, and cybersecurity**. I build practical applications and enjoy understanding how systems work under the hood. My daily stack includes Linux, Docker, Kotlin/Jetpack Compose, FastAPI, Flask, and ESP32/Arduino-based systems.
 
-| Section | Details |
-|---------|---------|
-| 🔭 **Currently learning** | Python, Linux, Docker, FastAPI, backend development |
-| **Interests** | Cybersecurity, automation, embedded systems, penetration testing concepts |
-| ⚡ **Goal** | Improve skills by building useful and real projects |
+<table>
+  <tr>
+    <td>🔭 <strong>Currently building</strong></td>
+    <td>Android apps with Kotlin & Jetpack Compose, backend services with FastAPI & Flask</td>
+  </tr>
+  <tr>
+    <td>🧭 <strong>Interests</strong></td>
+    <td>Cybersecurity, penetration testing, automation, embedded systems</td>
+  </tr>
+  <tr>
+    <td>⚡ <strong>Goal</strong></td>
+    <td>Build secure, efficient, and genuinely useful software</td>
+  </tr>
+  <tr>
+    <td>📍 <strong>Location</strong></td>
+    <td>Dhaka, Bangladesh (Remote friendly)</td>
+  </tr>
+</table>
 
 ---
 
 ## 🧰 Tech Stack
 
-### Languages
+<table>
+  <tr>
+    <td><strong>Languages</strong></td>
+    <td>
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=java&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-### Frameworks & Tools
+</td>
+  </tr>
+  <tr>
+    <td><strong>Frameworks & Tools</strong></td>
+    <td>
+
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -59,53 +88,39 @@ I am a junior developer focused on **Python, backend development, automation, an
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
+</td>
+  </tr>
+</table>
+
 ---
 
-## 📁 My Own Projects
+## 📁 Featured Projects
 
-These are the projects I created and maintain myself:
-
-### Backend & Web
-- [build-apk-in-termux](https://github.com/mahadihasan9/build-apk-in-termux) — Build APKs directly from Termux
-- [fastAPI_project](https://github.com/mahadihasan9/fastAPI_project) — FastAPI photo upload and management app
-- [Personal-group-chat](https://github.com/mahadihasan9/Personal-group-chat) — Flask group chat app
-- [Personal-group-chat-pro](https://github.com/mahadihasan9/Personal-group-chat-pro) — Advanced real-time chat system
-- [small-video-sharing-website](https://github.com/mahadihasan9/small-video-sharing-website) — Video gallery web app
-- [my_web](https://github.com/mahadihasan9/my_web) — Personal web project
-- [WoW-game-for-telegram](https://github.com/mahadihasan9/WoW-game-for-telegram) — Telegram RPG game project
-
-### Python library
-- [cryzen](https://github.com/mahadihasan9/cryzen) — Python encryption library project
-- [Osman_Hadi](https://github.com/mahadihasan9/Osman_Hadi) — Archive library
-
-### Arduino project
-- [ESP32TelegramBot](https://github.com/mahadihasan9/ESP32TelegramBot) — Telegram bot for ESP32
----
-
-## 📚 Forked / Learning Projects
-
-These are projects I learned from or used as references, not my original ones:
-
-- [blue-deauth](https://github.com/mahadihasan9/blue-deauth)
-- [cloudflared-termux](https://github.com/mahadihasan9/cloudflared-termux)
-- [ESP32-Deauther](https://github.com/mahadihasan9/ESP32-Deauther)
-- [esp32-wifi-penetration-tool](https://github.com/mahadihasan9/esp32-wifi-penetration-tool)
-- [FlagSecurePatcher](https://github.com/mahadihasan9/FlagSecurePatcher)
-- [hackingtool](https://github.com/mahadihasan9/hackingtool)
-- [OneShot](https://github.com/mahadihasan9/OneShot)
-- [termux-android-hello](https://github.com/mahadihasan9/termux-android-hello)
-- [Zygisk-Il2CppDumper](https://github.com/mahadihasan9/Zygisk-Il2CppDumper)
-- [KittyMemoryEx](https://github.com/mahadihasan9/KittyMemoryEx.git)
+| Project | Description | Stack |
+|---------|-------------|-------|
+| [IronWill](https://github.com/mahadihasan9/IronWill) | Privacy-focused habit & streak tracker with progressive goals, history, and PIN/disguise mode · [APK](https://github.com/mahadihasan9/IronWill/releases/tag/3.3) | Kotlin · Compose · Material 3 |
+| [build-apk-in-termux](https://github.com/mahadihasan9/build-apk-in-termux) | Compile, sign, and build Android APKs natively inside Termux | Bash · Makefile · Android |
+| [fastAPI_project](https://github.com/mahadihasan9/fastAPI_project) | Photo upload, validation, and media management service | FastAPI · Python · Docker |
+| [Personal-group-chat-pro](https://github.com/mahadihasan9/Personal-group-chat-pro) | Real-time multi-user group chat with instant messaging | Flask · WebSockets · Python |
+| [Personal-group-chat](https://github.com/mahadihasan9/Personal-group-chat) | Lightweight Flask-based group chat application | Flask · Python |
+| [small-video-sharing-website](https://github.com/mahadihasan9/small-video-sharing-website) | Video gallery and streaming app with upload and playback | Flask · Python · HTML5 |
+| [WoW-game-for-telegram](https://github.com/mahadihasan9/WoW-game-for-telegram) | Text-based RPG adventure bot for Telegram groups | Python · Telegram API |
+| [my_web](https://github.com/mahadihasan9/my_web) | Personal portfolio website | HTML · CSS · JavaScript |
+| [cryzen](https://pypi.org/project/cryzen/) | Encryption, decryption, and secure key generation library | Python · PyPI |
+| [Osman_Hadi](https://pypi.org/project/osman-hadi/) | ASCII-art archive library | Python · PyPI |
+| [ESP32TelegramBot](https://github.com/mahadihasan9/ESP32TelegramBot) | ESP32 firmware for telemetry, GPIO control, and notifications | C++ · Arduino · ESP32 |
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mahadihasan9&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" />
-  <br />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahadihasan9&layout=compact&theme=default&hide_border=true" alt="Top Languages" />
+  <img src="https://img.shields.io/github/followers/mahadihasan9?label=Followers&style=flat-square&color=3b82f6" alt="GitHub Followers" />
+  <img src="https://img.shields.io/github/stars/mahadihasan9?label=Stars&style=flat-square&color=f59e0b" alt="Total Stars" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fmahadihasan9&query=%24.public_repos&label=Repos&style=flat-square&color=06b6d4" alt="Public Repos" />
 </p>
+
+**Main languages across my repositories:** Kotlin, Python, HTML/CSS, JavaScript, C/C++
 
 ---
 
@@ -114,10 +129,15 @@ These are projects I learned from or used as references, not my original ones:
 - 📧 **Email:** `islammdmahadi942@gmail.com`
 - 📧 **Email:** `mahdi.bin.iqbal.x1@gmail.com`
 - 🌐 **Website:** [mahdi-bin-iqbal.netlify.app](https://mahdi-bin-iqbal.netlify.app/)
-- 📍 **Location:** Savar, Dhaka
+- 📍 **Location:** Dhaka, Bangladesh
 - 💬 **Telegram:** [@mahadihasan099](https://t.me/mahadihasan099)
+- 📱 **WhatsApp:** [+880 1701 902728](https://wa.me/+8801701902728)
 - 📘 **Facebook:** [Mahdi Bin Iqbal](https://www.facebook.com/mahdibiniqbal999)
 
 ---
 
-> Learning every day and building small but meaningful projects 🚀
+<div align="center">
+
+> Building secure, practical software one project at a time 🚀
+
+</div>
