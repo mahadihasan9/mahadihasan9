@@ -98,7 +98,7 @@ I am a software developer focused on **Python, backend development, Android deve
 
 | Project | Description | Stack |
 |---------|-------------|-------|
-| [IronWill](https://github.com/mahadihasan9/IronWill) | Privacy-focused habit & streak tracker with progressive goals, history, and PIN/disguise mode · [APK](https://github.com/mahadihasan9/IronWill/releases/tag/3.3) | Kotlin · Compose · Material 3 |
+| [IronWill](https://github.com/mahadihasan9/IronWill) | Privacy-focused habit & streak tracker with progressive goals, history, and PIN/disguise mode · [APK](https://github.com/mahadihasan9/IronWill/releases/latest) | Kotlin · Compose · Material 3 |
 | [build-apk-in-termux](https://github.com/mahadihasan9/build-apk-in-termux) | Compile, sign, and build Android APKs natively inside Termux | Bash · Makefile · Android |
 | [fastAPI_project](https://github.com/mahadihasan9/fastAPI_project) | Photo upload, validation, and media management service | FastAPI · Python · Docker |
 | [Personal-group-chat-pro](https://github.com/mahadihasan9/Personal-group-chat-pro) | Real-time multi-user group chat with instant messaging | Flask · WebSockets · Python |
