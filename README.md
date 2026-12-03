@@ -11,21 +11,25 @@
 
 # Mahdi Bin Iqbal
 
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=620&lines=Backend+Developer;Python+%26+Android+Developer;Cybersecurity+Enthusiast;Building+secure%2C+practical+software" alt="Typing SVG" />
+</a>
+
 **Backend Developer · Python & Android Developer · Cybersecurity Enthusiast**
 
 Building secure, practical software and learning by shipping real projects.
 
 <a href="https://mahdi-bin-iqbal.netlify.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Website-3498db?style=flat-square&logo=firefox-browser" alt="Portfolio" />
+  <img src="https://img.shields.io/badge/Portfolio-Website-3498db?style=flat-square&logo=firefox-browser&logoColor=white" alt="Portfolio" />
 </a>
 <a href="mailto:islammdmahadi942@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Gmail-e74c3c?style=flat-square&logo=gmail" alt="Email" />
+  <img src="https://img.shields.io/badge/Email-Gmail-e74c3c?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
 </a>
 <a href="https://github.com/mahadihasan9">
-  <img src="https://img.shields.io/badge/GitHub-mahadihasan9-333333?style=flat-square&logo=github" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitHub-mahadihasan9-333333?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
 </a>
 <a href="https://t.me/mahadihasan099">
-  <img src="https://img.shields.io/badge/Telegram-%40mahadihasan099-0088CC?style=flat-square&logo=telegram" alt="Telegram" />
+  <img src="https://img.shields.io/badge/Telegram-%40mahadihasan099-0088CC?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" />
 </a>
 
 </div>
@@ -39,7 +43,11 @@ I am a software developer focused on **Python, backend development, Android deve
 <table>
   <tr>
     <td>🔭 <strong>Currently building</strong></td>
-    <td>Android apps with Kotlin & Jetpack Compose, backend services with FastAPI & Flask</td>
+    <td>Android apps with Kotlin &amp; Jetpack Compose, backend services with FastAPI &amp; Flask</td>
+  </tr>
+  <tr>
+    <td>🌱 <strong>Currently learning</strong></td>
+    <td>Advanced backend architecture, system design, and offensive security fundamentals</td>
   </tr>
   <tr>
     <td>🧭 <strong>Interests</strong></td>
@@ -53,7 +61,60 @@ I am a software developer focused on **Python, backend development, Android deve
     <td>📍 <strong>Location</strong></td>
     <td>Dhaka, Bangladesh (Remote friendly)</td>
   </tr>
+  <tr>
+    <td>💬 <strong>Open to</strong></td>
+    <td>Collaboration, freelance work, and open-source contributions</td>
+  </tr>
 </table>
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/mahadihasan9/aurora-boot-themes">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahadihasan9&repo=aurora-boot-themes&theme=tokyonight&hide_border=true" alt="aurora-boot-themes" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/mahadihasan9/IronWill">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahadihasan9&repo=IronWill&theme=tokyonight&hide_border=true" alt="IronWill" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/mahadihasan9/build-apk-in-termux">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahadihasan9&repo=build-apk-in-termux&theme=tokyonight&hide_border=true" alt="build-apk-in-termux" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/mahadihasan9/small-video-sharing-website">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahadihasan9&repo=small-video-sharing-website&theme=tokyonight&hide_border=true" alt="small-video-sharing-website" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/mahadihasan9/Personal-group-chat-pro">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahadihasan9&repo=Personal-group-chat-pro&theme=tokyonight&hide_border=true" alt="Personal-group-chat-pro" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/mahadihasan9/ESP32TelegramBot">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahadihasan9&repo=ESP32TelegramBot&theme=tokyonight&hide_border=true" alt="ESP32TelegramBot" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/mahadihasan9?tab=repositories">
+    <img src="https://img.shields.io/badge/View%20All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories" />
+  </a>
+</p>
 
 ---
 
@@ -76,7 +137,7 @@ I am a software developer focused on **Python, backend development, Android deve
 </td>
   </tr>
   <tr>
-    <td><strong>Frameworks & Tools</strong></td>
+    <td><strong>Frameworks &amp; Tools</strong></td>
     <td>
 
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
@@ -94,24 +155,6 @@ I am a software developer focused on **Python, backend development, Android deve
 
 ---
 
-## 📁 Featured Projects
-
-| Project | Description | Stack |
-|---------|-------------|-------|
-| [IronWill](https://github.com/mahadihasan9/IronWill) | Privacy-focused habit & streak tracker with progressive goals, history, and PIN/disguise mode · [APK](https://github.com/mahadihasan9/IronWill/releases/latest) | Kotlin · Compose · Material 3 |
-| [build-apk-in-termux](https://github.com/mahadihasan9/build-apk-in-termux) | Compile, sign, and build Android APKs natively inside Termux | Bash · Makefile · Android |
-| [fastAPI_project](https://github.com/mahadihasan9/fastAPI_project) | Photo upload, validation, and media management service | FastAPI · Python · Docker |
-| [Personal-group-chat-pro](https://github.com/mahadihasan9/Personal-group-chat-pro) | Real-time multi-user group chat with instant messaging | Flask · WebSockets · Python |
-| [Personal-group-chat](https://github.com/mahadihasan9/Personal-group-chat) | Lightweight Flask-based group chat application | Flask · Python |
-| [small-video-sharing-website](https://github.com/mahadihasan9/small-video-sharing-website) | Video gallery and streaming app with upload and playback | Flask · Python · HTML5 |
-| [WoW-game-for-telegram](https://github.com/mahadihasan9/WoW-game-for-telegram) | Text-based RPG adventure bot for Telegram groups | Python · Telegram API |
-| [my_web](https://github.com/mahadihasan9/my_web) | Personal portfolio website | HTML · CSS · JavaScript |
-| [cryzen](https://pypi.org/project/cryzen/) | Encryption, decryption, and secure key generation library | Python · PyPI |
-| [Osman_Hadi](https://pypi.org/project/osman-hadi/) | ASCII-art archive library | Python · PyPI |
-| [ESP32TelegramBot](https://github.com/mahadihasan9/ESP32TelegramBot) | ESP32 firmware for telemetry, GPIO control, and notifications | C++ · Arduino · ESP32 |
-
----
-
 ## 📊 GitHub Stats
 
 <p align="center">
@@ -120,18 +163,42 @@ I am a software developer focused on **Python, backend development, Android deve
   <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fmahadihasan9&query=%24.public_repos&label=Repos&style=flat-square&color=06b6d4" alt="Public Repos" />
 </p>
 
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mahadihasan9&show_icons=true&hide_border=true&theme=tokyonight&count_private=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahadihasan9&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=mahadihasan9&hide_border=true&theme=tokyonight" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=mahadihasan9&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mahadihasan9&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" />
+</p>
+
 **Main languages across my repositories:** Kotlin, Python, HTML/CSS, JavaScript, C/C++
 
 ---
 
-## 📞 Contact
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://mahdi-bin-iqbal.netlify.app/"><img src="https://img.shields.io/badge/Website-3498db?style=for-the-badge&logo=firefox-browser&logoColor=white" alt="Website" /></a>
+  <a href="https://t.me/mahadihasan099"><img src="https://img.shields.io/badge/Telegram-0088CC?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://www.facebook.com/mahdibiniqbal999"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://wa.me/8801701902728"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+</p>
 
 - 📧 **Email:** `islammdmahadi942@gmail.com`
 - 📧 **Email:** `mahdi.bin.iqbal.x1@gmail.com`
 - 🌐 **Website:** [mahdi-bin-iqbal.netlify.app](https://mahdi-bin-iqbal.netlify.app/)
 - 📍 **Location:** Dhaka, Bangladesh
 - 💬 **Telegram:** [@mahadihasan099](https://t.me/mahadihasan099)
-- 📱 **WhatsApp:** [+880 1701 902728](https://wa.me/+8801701902728)
+- 📱 **WhatsApp:** [+880 1701 902728](https://wa.me/8801701902728)
 - 📘 **Facebook:** [Mahdi Bin Iqbal](https://www.facebook.com/mahdibiniqbal999)
 
 ---
@@ -139,5 +206,7 @@ I am a software developer focused on **Python, backend development, Android deve
 <div align="center">
 
 > Building secure, practical software one project at a time 🚀
+
+⭐ If you find my work useful, consider starring the repositories!
 
 </div>
