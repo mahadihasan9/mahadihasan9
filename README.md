@@ -15,7 +15,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=620&lines=Backend+Developer;Python+%26+Android+Developer;Cybersecurity+Enthusiast;Building+secure%2C+practical+software" alt="Typing SVG" />
 </a>
 
-**Backend Developer · Python & Android Developer · Cybersecurity Enthusiast**
+**Backend Developer · Automation Builder · Cybersecurity Enthusiast**
 
 Building secure, practical software and learning by shipping real projects.
 
@@ -58,8 +58,12 @@ I am a software developer focused on **Python, backend development, Android deve
     <td>Build secure, efficient, and genuinely useful software</td>
   </tr>
   <tr>
+    <td>🎓 <strong>Education</strong></td>
+    <td>Diploma in CST, RISDA Institute of Technology</td>
+  </tr>
+  <tr>
     <td>📍 <strong>Location</strong></td>
-    <td>Dhaka, Bangladesh (Remote friendly)</td>
+    <td>Savar, Dhaka, Bangladesh (Remote friendly)</td>
   </tr>
   <tr>
     <td>💬 <strong>Open to</strong></td>
@@ -71,6 +75,7 @@ I am a software developer focused on **Python, backend development, Android deve
 
 ## 🚀 Featured Projects
 
+<!-- PINNED:START -->
 <table>
   <tr>
     <td width="50%">
@@ -86,20 +91,8 @@ I am a software developer focused on **Python, backend development, Android deve
   </tr>
   <tr>
     <td width="50%">
-      <a href="https://github.com/mahadihasan9/build-apk-in-termux">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahadihasan9&repo=build-apk-in-termux&theme=tokyonight&hide_border=true" alt="build-apk-in-termux" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/mahadihasan9/small-video-sharing-website">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahadihasan9&repo=small-video-sharing-website&theme=tokyonight&hide_border=true" alt="small-video-sharing-website" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/mahadihasan9/Personal-group-chat-pro">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahadihasan9&repo=Personal-group-chat-pro&theme=tokyonight&hide_border=true" alt="Personal-group-chat-pro" />
+      <a href="https://github.com/mahadihasan9/earth-kernel-fix-apatch">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahadihasan9&repo=earth-kernel-fix-apatch&theme=tokyonight&hide_border=true" alt="earth-kernel-fix-apatch" />
       </a>
     </td>
     <td width="50%">
@@ -108,7 +101,38 @@ I am a software developer focused on **Python, backend development, Android deve
       </a>
     </td>
   </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/mahadihasan9/android-native-imgui">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahadihasan9&repo=android-native-imgui&theme=tokyonight&hide_border=true" alt="android-native-imgui" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/mahadihasan9/nb9-hook">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahadihasan9&repo=nb9-hook&theme=tokyonight&hide_border=true" alt="nb9-hook" />
+      </a>
+    </td>
+  </tr>
 </table>
+<!-- PINNED:END -->
+
+<p align="center">
+  <a href="https://github.com/mahadihasan9/MW305RControl/releases/tag/main">
+    <img src="https://img.shields.io/badge/MW305R%20Control-Download%20APK-7c3aed?style=for-the-badge&logo=android&logoColor=white" alt="Download MW305R Control APK" />
+  </a>
+  <a href="https://marketplace.visualstudio.com/items?itemName=mahdibiniqbal.index-of-array">
+    <img src="https://img.shields.io/badge/Index%20of%20Array-VS%20Code%20Marketplace-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Index of Array on VS Code Marketplace" />
+  </a>
+  <a href="https://marketplace.visualstudio.com/items?itemName=mahdibiniqbal.hex-to-any">
+    <img src="https://img.shields.io/badge/Hex%20to%20Any-VS%20Code%20Marketplace-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Hex to Any on VS Code Marketplace" />
+  </a>
+  <a href="https://pypi.org/project/cryzen/">
+    <img src="https://img.shields.io/badge/cryzen-PyPI-3776AB?style=for-the-badge&logo=pypi&logoColor=white" alt="cryzen on PyPI" />
+  </a>
+  <a href="https://pypi.org/project/osman-hadi/">
+    <img src="https://img.shields.io/badge/osman--hadi-PyPI-3776AB?style=for-the-badge&logo=pypi&logoColor=white" alt="osman-hadi on PyPI" />
+  </a>
+</p>
 
 <p align="center">
   <a href="https://github.com/mahadihasan9?tab=repositories">
@@ -144,9 +168,11 @@ I am a software developer focused on **Python, backend development, Android deve
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 </td>
@@ -196,7 +222,7 @@ I am a software developer focused on **Python, backend development, Android deve
 - 📧 **Email:** `islammdmahadi942@gmail.com`
 - 📧 **Email:** `mahdi.bin.iqbal.x1@gmail.com`
 - 🌐 **Website:** [mahdi-bin-iqbal.netlify.app](https://mahdi-bin-iqbal.netlify.app/)
-- 📍 **Location:** Dhaka, Bangladesh
+- 📍 **Location:** Savar, Dhaka, Bangladesh
 - 💬 **Telegram:** [@mahadihasan099](https://t.me/mahadihasan099)
 - 📱 **WhatsApp:** [+880 1701 902728](https://wa.me/8801701902728)
 - 📘 **Facebook:** [Mahdi Bin Iqbal](https://www.facebook.com/mahdibiniqbal999)
